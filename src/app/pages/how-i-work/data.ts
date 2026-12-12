@@ -138,8 +138,8 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         title: 'The problem',
         paragraphs: [
           'I used to hate setting up a computer. Reinstalling meant installing every tool and recreating every setting by hand, which was long and annoying.',
-          'I also did not want a broken or lost computer to cost me data, or the time to set everything up again. Such events are rare, but one would be disruptive.',
-          'I also use more than one computer, and I wanted to switch between them easily.',
+          'I also did not want a broken or lost computer to cost me data, or the time to set everything up again. Such an event is unlikely, but would be disruptive.',
+          'I also use more than one computer, and I wanted to be able to switch between them easily.',
         ],
       },
       {
