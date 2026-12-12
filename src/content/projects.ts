@@ -39,7 +39,7 @@ export const PROJECT_GROUPS: readonly PersonalProjectGroup[] = [
       {
         title: 'TypeScript libraries',
         text: [
-          'A set of small TypeScript libraries that my other projects build on:',
+          'A set of TypeScript libraries that my other projects build on:',
           {
             items: [
               '[assert](https://github.com/mrzli-jslib/assert): Narrows types with assertions that fail fast with clear messages.',
