@@ -55,7 +55,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'Improving the process',
         paragraphs: [
-          'After finishing work, I look at where it went wrong or slowed down, such as recurring agent mistakes or weak verification, and adjust the skills and rules to match. Each improvement makes the next one easier. Better skills make the agents work better, a better project workflow makes changes faster and verification cheaper, and a better architecture makes new features easier to add.',
+          'After finishing work, I look at where it went wrong or slowed down, such as recurring agent mistakes or weak verification, and adjust the skills and rules to match. This forms a feedback loop, in which each improvement makes the next one easier. Better skills make the agents work better, a better project workflow makes changes faster and verification cheaper, and a better architecture makes new features easier to add.',
         ],
       },
       {
@@ -121,7 +121,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         period: 'Since October 2026',
         paragraphs: [
           "In early October 2026, I tried Anthropic's Claude Opus 5.5, and from there things took off quickly. The model works remarkably well. At the same time, my process changed dramatically, in the feedback loop described above. Development has become incredibly fun: I say what I want and get it, and so far the only limit seems to be how fast I can think through features and architecture.",
-          'By some raw measures, by December 2026 my output was about a hundred times what it was before I worked with agents, and most of that growth came after October. That is probably not far from what many others who embraced agentic development have seen. It has some downsides, but they are small next to the gain. I measured it mostly on personal projects, though. On client work, with the constraints, justified or otherwise, that come with it, the gain would still be large, but not as dramatic.',
+          'By some raw measures, by December 2026 my output was about a hundred times what it was before I worked with agents, and most of that growth came after October. That is probably not far from what many others who embraced agentic development have seen. It has some downsides, but they are small next to the gain. I measured it mostly on personal projects, though. On client work, with the constraints, justified or otherwise, that come with it, the gain, while still large, would probably be less dramatic.',
         ],
       },
     ],
