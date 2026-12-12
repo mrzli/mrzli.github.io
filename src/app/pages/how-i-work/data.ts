@@ -19,7 +19,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
     label: 'Agentic Development',
     title: 'How I direct AI coding agents',
     paragraphs: [
-      'I build software by directing AI coding agents, mainly Claude Code, through the whole cycle: clarifying requirements, design, planning, implementation, and review. I make the decisions and judge the results.',
+      'I build software by directing AI coding agents, mainly Claude Code, through the whole cycle: clarifying requirements, design, planning, implementation, and review. I treat the process itself as something to engineer: the skills, rules, and checks that steer the agents are versioned, tested, and improved after each piece of work.',
     ],
     subsections: [
       {
