@@ -20,7 +20,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
     title: 'How I direct AI coding agents',
     paragraphs: [
       'I build software by directing AI coding agents, mainly Claude Code, through the whole cycle: clarifying requirements, design, planning, implementation, and review.',
-      'I treat the process itself as something to engineer: the skills, rules, and checks that steer the agents are versioned, tested, and improved after each piece of work.',
+      'I treat the process itself as something to engineer: the skills, rules, and checks that steer the agents are versioned like code and improved over time.',
     ],
     subsections: [
       {
@@ -49,10 +49,10 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'A system, not ad hoc prompting',
         paragraphs: [
-          'I maintain a public collection of a few dozen [agent skills](https://github.com/mrzli/skills), reusable instructions an agent loads for one kind of task. They cover planning, implementation, code and architecture review, bug fixing, and implementing agreed work in the background while the discussion continues.',
+          'I maintain a public collection of a few dozen [agent skills](https://github.com/mrzli/skills), reusable instructions an agent loads for one kind of task. They cover design, implementation, code and architecture review, bug fixing, and implementing agreed work in the background.',
           'Routing tests check that an agent picks the right skill for a request.',
-          "Projects get the same development tooling from a template I maintain, [project-tooling](https://github.com/mrzli/project-tooling), which sets up a single command for a project's development tasks and keeps it in sync, so agents find the same commands everywhere.",
-          'A group of related repositories, such as my family of libraries, gets a meta repository of its own. It holds what the repositories share but none of them owns: plans, the backlog, investigations, and the instructions and skills for sessions that work across the whole group.',
+          "My newer projects get the same development tooling from a template I maintain, [project-tooling](https://github.com/mrzli/project-tooling), which sets up a single command for a project's development tasks and keeps it in sync, so agents find the same commands everywhere.",
+          'A group of related repositories, such as my family of libraries, gets a meta repository of its own. It holds what the repositories share but none of them owns: plans, the backlog, investigations, the library templates, and the instructions for sessions that work across the whole group.',
         ],
       },
       {
@@ -66,7 +66,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         title: 'Quality controls',
         paragraphs: [
           "I automate as much of the checking as I can, setting up tests, linters, and other checks with the agents' help, so the work is verified deterministically rather than by judgment alone. Each project states which checks each kind of change requires.",
-          'Each agent runs on a model that fits its kind of work: the cheapest for contained changes, a middle one for changes across several parts of the code, and the most capable for bugs, performance work, investigations, and open design questions. Before a change is merged, an agent on a stronger model than the one that wrote it reviews the change, as deeply as its risk calls for. User interface changes are also checked in the running application, such as a real browser for a website.',
+          'Each agent runs on a model that fits its kind of work: the cheapest for contained changes, a middle one for changes across several parts of the code, and the most capable for bugs, performance work, investigations, and open design questions. Before a change is merged, another agent reviews it, usually on the most capable model, as deeply as its risk calls for. User interface changes are also checked in the running application, such as a real browser for a website.',
         ],
       },
       {
@@ -156,7 +156,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
     label: 'Workstation',
     title: 'A workstation defined as code',
     paragraphs: [
-      'My base system is [Omarchy](https://omarchy.org/), and everything I add on top of it, the programs I use and their settings, is defined as code in my repository [Archon](https://github.com/mrzli/archon). Installing or updating all of it on a machine is usually one short command.',
+      'My base system is [Omarchy](https://omarchy.org/), and everything I add on top of it, the programs I use and their settings, is defined as code in my repository [Archon](https://github.com/mrzli/archon). Keeping a machine up to date with it takes one short command.',
     ],
     subsections: [
       {
@@ -170,7 +170,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'The system',
         paragraphs: [
-          'I use Omarchy, a ready-made Arch Linux setup built around the Hyprland window manager. Linux gives me complete flexibility, and Omarchy is modern, looks and feels great, and comes set up close to how I want to work, so I get everything I need with little effort. It is also built with agentic development in mind, which suits how I work. Archon builds on it, adding the software and configuration I use and removing what I do not.',
+          'I use Omarchy, a ready-made Arch Linux setup built around the Hyprland window manager. Linux gives me complete flexibility, and Omarchy is modern, looks and feels great, and comes set up close to how I want to work, so I get everything I need with little effort. It is also built with agentic development in mind, which suits how I work.',
         ],
       },
       {
@@ -178,7 +178,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         paragraphs: [
           'The initial setup of a new computer takes a few commands and a few minutes to download and install everything. Later updates take one command and a few seconds.',
           'My whole setup is in Archon, and all my code and data, Archon included, are stored remotely or can be regenerated, so if a computer fails, I lose nothing I cannot replace. I can also switch between machines freely.',
-          'Every machine has the same tools and settings, including my [AI agent skills](https://github.com/mrzli/skills) and instructions. When I change how the agents work, every running agent session picks up the change at once.',
+          'Every machine has the same tools and settings, including my [AI agent skills](https://github.com/mrzli/skills) and instructions. When I change how the agents work, one command applies the change and restarts every running agent session with it.',
           'All my projects live in one place and stay in sync, and I can see at a glance where work is left unfinished. I keep my secrets, such as API tokens, in one place and sync them to all my projects with one command.',
           'One command opens and closes workspaces to match the projects I choose to work on. When I want to read the code itself, the same command opens those projects in an editor.',
         ],
