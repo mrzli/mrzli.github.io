@@ -12,7 +12,7 @@ export interface ExperienceEntry {
   readonly projects: readonly ExperienceProject[];
 }
 
-export type ExperienceProject = ProjectDescription & {
+export type ExperienceProject = ProjectDescription<string> & {
   readonly contentKey: ExperienceProjectKey;
 };
 

@@ -33,6 +33,18 @@ export const PersonalProject: Story = {
   },
 };
 
+const libraries = PROJECT_ITEMS.find((project) => project.title === 'TypeScript libraries')!;
+
+export const WithList: Story = {
+  args: {
+    title: libraries.title,
+    headingAs: 'h2',
+    text: libraries.text,
+    contributionText: libraries.contributionText,
+    tags: libraries.tags,
+  },
+};
+
 const integration = EXPERIENCE_SECTIONS.flatMap((section) => section.projects).find(
   (project) => project.title === 'Oracle Eloqua to mobile messaging integration',
 )!;

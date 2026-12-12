@@ -1,9 +1,12 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router';
 
+import type { TextBlock } from '@/content/types';
+
 import { cn } from '../../util';
 import { SPLIT_LAYOUT_CLASS_NAME } from '../layout/split-layout';
 import { TagList } from '../layout/tag-list';
+import { UnorderedList } from '../unordered-list';
 import { Typography } from './typography';
 
 const PROJECT_HEADING_ELEMENTS = ['h2', 'h3'] as const;
@@ -13,8 +16,8 @@ export interface ProjectDetailsProps {
   readonly title: string;
   readonly titleHref?: string;
   readonly headingAs: ProjectHeadingElement;
-  readonly text: readonly string[];
-  readonly contributionText: readonly string[];
+  readonly text: readonly TextBlock[];
+  readonly contributionText: readonly TextBlock[];
   readonly tags: readonly string[];
   readonly split?: boolean;
 }
@@ -44,20 +47,12 @@ export function ProjectDetails({
   );
   const body = (
     <>
-      <Typography variant='prose' as='div' className='space-y-4'>
-        {text.map((paragraph, index) => (
-          <p key={index}>{paragraph}</p>
-        ))}
-      </Typography>
+      <TextBlocks blocks={text} />
       <div className='space-y-2 border-l-2 border-slate-300 pl-4 dark:border-slate-600'>
         <Typography variant='card-title-muted' as={headingAs === 'h2' ? 'h3' : 'h4'}>
           My contribution
         </Typography>
-        <Typography variant='prose' as='div' className='space-y-4'>
-          {contributionText.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
-          ))}
-        </Typography>
+        <TextBlocks blocks={contributionText} />
       </div>
     </>
   );
@@ -81,5 +76,23 @@ export function ProjectDetails({
       {body}
       {tagList}
     </>
+  );
+}
+
+interface TextBlocksProps {
+  readonly blocks: readonly TextBlock[];
+}
+
+function TextBlocks({ blocks }: TextBlocksProps): ReactNode {
+  return (
+    <Typography variant='prose' as='div' className='space-y-4'>
+      {blocks.map((block, index) =>
+        typeof block === 'string' ? (
+          <p key={index}>{block}</p>
+        ) : (
+          <UnorderedList key={index} items={block.items} />
+        ),
+      )}
+    </Typography>
   );
 }

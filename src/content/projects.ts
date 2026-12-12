@@ -58,10 +58,19 @@ export const PROJECT_ITEMS: readonly PersonalProject[] = [
     ],
   },
   {
-    title: 'JavaScript libraries',
+    title: 'TypeScript libraries',
     text: [
-      'A set of small TypeScript libraries that my other projects build on.',
-      'They cover assertions that narrow types, declaring command-line commands once to parse, document, and complete them, generic React controls built on shadcn/ui and Base UI, strict utility types, safe short descriptions of any value for messages, and strict number parsing and rounding.',
+      'A set of small TypeScript libraries that my other projects build on:',
+      {
+        items: [
+          'assert: assertions that narrow types and fail fast with clear messages.',
+          'cli: declares command-line commands once to parse, document, and complete them.',
+          'controls: generic React controls built on shadcn/ui and Base UI, styled with Tailwind.',
+          'generic-types: strict utility types for TypeScript objects, with no runtime code.',
+          'inspect: turns any value into a short, safe text for messages.',
+          'numeric: strict number parsing, rounding, clamping, and other number helpers.',
+        ],
+      },
     ],
     contributionText: [
       'I maintain all the libraries. They share one set of rules, templates, and tooling, so each one is built and tested the same way.',
@@ -78,14 +87,7 @@ export const PROJECT_ITEMS: readonly PersonalProject[] = [
       'Oxfmt',
       'tsdown',
     ],
-    links: [
-      { label: 'assert', href: 'https://github.com/mrzli-jslib/assert' },
-      { label: 'cli', href: 'https://github.com/mrzli-jslib/cli' },
-      { label: 'controls', href: 'https://github.com/mrzli-jslib/controls' },
-      { label: 'generic-types', href: 'https://github.com/mrzli-jslib/generic-types' },
-      { label: 'inspect', href: 'https://github.com/mrzli-jslib/inspect' },
-      { label: 'numeric', href: 'https://github.com/mrzli-jslib/numeric' },
-    ],
+    links: [{ label: 'Source Code', href: 'https://github.com/mrzli/repos#mrzli-jslib-org' }],
   },
   {
     title: 'Symbol Jump',
