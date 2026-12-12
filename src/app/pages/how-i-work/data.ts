@@ -20,14 +20,14 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
     title: 'How I direct AI coding agents',
     paragraphs: [
       'I build software by directing AI coding agents, mainly Claude Code, through the whole cycle: clarifying requirements, design, planning, implementation, and review.',
-      'I treat the process itself as something to engineer: the skills, rules, and checks that steer the agents are versioned like code and improved over time.',
+      'I treat the process itself as something to engineer. The skills, rules, and checks that steer the agents are versioned like code and improved over time.',
     ],
     subsections: [
       {
         title: 'Who does what',
         paragraphs: [
           'I delegate as much of the work as I can. I no longer write code myself, and agents make many of the architectural decisions too, guided by my earlier decisions and the rules I have set.',
-          'I set the direction and decide how the work is done: the coding style, what kind of verification a project gets and which tools run it, the commands a project offers, and the libraries and project templates that new work starts from. I work out many of these together with the agents, and they get refined with each project.',
+          'I set the direction and decide how the work is done: the coding style, what kind of verification a project gets and which tools run it, the commands a project offers, and the libraries and project templates that new work starts from. I work out many of these together with the agents and refine them with each project.',
           'I check the results at a high level, sometimes decide on module organization or the architecture myself, and correct the agents when they get something wrong.',
         ],
       },
@@ -51,7 +51,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         paragraphs: [
           'I maintain a public collection of a few dozen [agent skills](https://github.com/mrzli/skills), reusable instructions an agent loads for one kind of task. They cover design, implementation, code and architecture review, bug fixing, and implementing agreed work in the background.',
           'Routing tests check that an agent picks the right skill for a request.',
-          "My newer projects get the same development tooling from a template I maintain, [project-tooling](https://github.com/mrzli/project-tooling), which sets up a single command for a project's development tasks and keeps it in sync, so agents find the same commands everywhere.",
+          "My newer projects get the same development tooling from a template I maintain, [project-tooling](https://github.com/mrzli/project-tooling). It sets up a single command for a project's development tasks and keeps it in sync, so agents find the same commands everywhere.",
           'A group of related repositories, such as my family of libraries, gets a meta repository of its own. It holds what the repositories share but none of them owns: plans, the backlog, investigations, the library templates, and the instructions for sessions that work across the whole group.',
         ],
       },
@@ -59,7 +59,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         title: 'Instructions kept like code',
         paragraphs: [
           'My [global agent rules](https://github.com/mrzli/archon/blob/master/data/home/.agents/AGENTS.md) are part of Archon, my workstation setup, so every project and machine uses the same rules. They define when an agent must ask for approval, how it reports its choices, and how it keeps Git history clean. They also put the quality of the result, such as the code, ahead of how much time and work the agents need to reach it, within reason.',
-          'They also shape how agents report back so that I can take in results quickly. I mostly dictate, so every question and option gets a short ID that I can refer to by saying the ID.',
+          'Other rules shape how agents report back, so I can take in results quickly. I mostly dictate, so every question and option gets a short ID that I can refer to by saying the ID.',
         ],
       },
       {
@@ -145,8 +145,8 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         title: 'Takeoff',
         period: 'Since October 2026',
         paragraphs: [
-          "In early October 2026, I tried Anthropic's Claude Opus 5.5, and from there things took off quickly. The model works remarkably well. At the same time, my process changed dramatically, in the feedback loop described above. Development has become incredibly fun: I say what I want and get it, and so far the only limit seems to be how fast I can think through features and architecture.",
-          'By some raw measures, by December 2026 my output was about a hundred times what it was before I worked with agents, and most of that growth came after October. That is probably not far from what many others who embraced agentic development have seen. It has some downsides, but they are small next to the gain. I measured it mostly on personal projects, though. Client work comes with more constraints, so the gain there is still large, but probably not as dramatic.',
+          "In early October 2026, I tried Anthropic's Claude Opus 5.5, and from there things took off quickly. The model works remarkably well. At the same time, my process changed dramatically, in the feedback loop described above. Development has become incredibly fun. I say what I want and get it, and so far the only limit seems to be how fast I can think through features and architecture.",
+          'By some raw measures, by December 2026 my output was about a hundred times what it was before I worked with agents, and most of that growth came after October. That is probably not far from what many others who embraced agentic development have seen. This way of working has some downsides, but they are small next to the gain. I measured it mostly on personal projects, though. Client work comes with more constraints, so the gain there is still large, but probably not as dramatic.',
         ],
       },
     ],
@@ -170,7 +170,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'The system',
         paragraphs: [
-          'I use Omarchy, a ready-made Arch Linux setup built around the Hyprland window manager. Linux gives me complete flexibility, and Omarchy is modern, looks and feels great, and comes set up close to how I want to work, so I get everything I need with little effort. It is also built with agentic development in mind, which suits how I work.',
+          'I use Omarchy, a ready-made Arch Linux setup built around the Hyprland window manager. Linux gives me complete flexibility. Omarchy is modern, looks and feels great, and comes set up close to how I want to work, so I get everything I need with little effort. It is also built with agentic development in mind, which suits how I work.',
         ],
       },
       {
@@ -178,7 +178,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         paragraphs: [
           'The initial setup of a new computer takes a few commands and a few minutes to download and install everything. Later updates take one command and a few seconds.',
           'My whole setup is in Archon, and all my code and data, Archon included, are stored remotely or can be regenerated, so if a computer fails, I lose nothing I cannot replace. I can also switch between machines freely.',
-          'Every machine has the same tools and settings, including my [AI agent skills](https://github.com/mrzli/skills) and instructions. When I change how the agents work, one command applies the change and restarts every running agent session with it.',
+          'Every machine has the same tools and settings, including my [AI agent skills](https://github.com/mrzli/skills) and global agent rules. When I change how the agents work, one command applies the change and restarts every running agent session with it.',
           'All my projects live in one place and stay in sync, and I can see at a glance where work is left unfinished. I keep my secrets, such as API tokens, in one place and sync them to all my projects with one command.',
           'One command opens and closes workspaces to match the projects I choose to work on. When I want to read the code itself, the same command opens those projects in an editor.',
         ],
