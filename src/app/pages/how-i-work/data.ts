@@ -95,14 +95,14 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       },
       {
         title: 'Functions and tests',
-        period: 'Early 2025',
+        period: '2025',
         paragraphs: [
           'By the first half of 2025, I was using models to write self-contained functions and full unit test files. The code they produced was not always perfect, but it removed much of the tedium.',
         ],
       },
       {
         title: 'Directing an agent',
-        period: 'New Year 2026',
+        period: 'First half of 2026',
         paragraphs: [
           'Over the 2026 New Year holidays, I had a few days to experiment. The models and tools had improved a lot. With light effort over about ten days, I built a small application of about 3,000 lines, including tests. I guided the agent explicitly, telling it what to build and how, and it wrote the code. That was my first real wow moment.',
           'Back on client projects, agents could often fully resolve small, well-defined issues.',
@@ -118,7 +118,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       },
       {
         title: 'Takeoff',
-        period: 'October 2026',
+        period: 'Since October 2026',
         paragraphs: [
           "In early October 2026, I tried Anthropic's Claude Opus 5.5, and from there things took off quickly. The model works remarkably well. At the same time, my process changed dramatically, in the feedback loop described above. Development has become incredibly fun: I say what I want and get it, and so far the only limit seems to be how fast I can think through features and architecture.",
           'My productivity has grown immensely, even compared with a month or two ago. The caveat is that this was on a personal project, free of the constraints, justified or otherwise, that come with client work.',
