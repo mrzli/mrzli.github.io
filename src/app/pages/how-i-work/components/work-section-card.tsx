@@ -1,7 +1,7 @@
 import {
   Card,
   CardHeader,
-  ProseParagraphs,
+  ProseBlocks,
   RelatedLinks,
   SPLIT_LAYOUT_CLASS_NAME,
   Subsection,
@@ -26,7 +26,7 @@ export function WorkSectionCard({
           <CardHeader label={label} title={title} />
           <div className={SPLIT_LAYOUT_CLASS_NAME}>
             <div className='lg:col-start-2'>
-              <ProseParagraphs paragraphs={paragraphs} />
+              <ProseBlocks blocks={paragraphs} />
             </div>
           </div>
         </div>

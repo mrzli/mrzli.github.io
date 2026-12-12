@@ -2,7 +2,7 @@ import {
   Card,
   CardHeader,
   PageContainer,
-  ProseParagraphs,
+  ProseBlocks,
   RelatedLinks,
   Subsection,
   Typography,
@@ -48,7 +48,7 @@ export function BackgroundPage(): ReactNode {
                 label='Additional Learning'
                 title='Structured learning outside formal education'
               />
-              <ProseParagraphs paragraphs={ADDITIONAL_LEARNING_PARAGRAPHS} />
+              <ProseBlocks blocks={ADDITIONAL_LEARNING_PARAGRAPHS} />
             </div>
 
             <div className='flex flex-col gap-8 border-t border-slate-200 pt-5 dark:border-slate-800'>

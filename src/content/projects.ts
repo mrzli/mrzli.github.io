@@ -67,7 +67,7 @@ export const PROJECT_ITEMS: readonly PersonalProject[] = [
           '[cli](https://github.com/mrzli-jslib/cli): Lets you declare command-line commands once to parse, document, and complete them.',
           '[controls](https://github.com/mrzli-jslib/controls): Provides generic React controls built on shadcn/ui and Base UI, styled with Tailwind.',
           '[generic-types](https://github.com/mrzli-jslib/generic-types): Provides strict utility types for TypeScript objects, with no runtime code.',
-          '[inspect](https://github.com/mrzli-jslib/inspect): Turns any value into a short, safe text for messages.',
+          '[inspect](https://github.com/mrzli-jslib/inspect): Turns any value into safe text for messages.',
           '[numeric](https://github.com/mrzli-jslib/numeric): Provides strict number parsing, rounding, clamping, and other number helpers.',
         ],
       },

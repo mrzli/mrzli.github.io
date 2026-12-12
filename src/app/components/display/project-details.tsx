@@ -6,8 +6,7 @@ import type { TextBlock } from '@/content/types';
 import { cn } from '../../util';
 import { SPLIT_LAYOUT_CLASS_NAME } from '../layout/split-layout';
 import { TagList } from '../layout/tag-list';
-import { UnorderedList } from '../unordered-list';
-import { InlineMarkdown } from './inline-markdown';
+import { ProseBlocks } from './prose-blocks';
 import { Typography } from './typography';
 
 const PROJECT_HEADING_ELEMENTS = ['h2', 'h3'] as const;
@@ -48,12 +47,12 @@ export function ProjectDetails({
   );
   const body = (
     <>
-      <TextBlocks blocks={text} />
+      <ProseBlocks blocks={text} />
       <div className='space-y-2 border-l-2 border-slate-300 pl-4 dark:border-slate-600'>
         <Typography variant='card-title-muted' as={headingAs === 'h2' ? 'h3' : 'h4'}>
           My contribution
         </Typography>
-        <TextBlocks blocks={contributionText} />
+        <ProseBlocks blocks={contributionText} />
       </div>
     </>
   );
@@ -77,33 +76,5 @@ export function ProjectDetails({
       {body}
       {tagList}
     </>
-  );
-}
-
-interface TextBlocksProps {
-  readonly blocks: readonly TextBlock[];
-}
-
-function TextBlocks({ blocks }: TextBlocksProps): ReactNode {
-  return (
-    <Typography variant='prose' as='div' className='space-y-4'>
-      {blocks.map((block, index) =>
-        typeof block === 'string' ? (
-          <p key={index}>
-            <InlineMarkdown text={block} />
-          </p>
-        ) : (
-          <UnorderedList
-            key={index}
-            items={block.items}
-            renderItem={(item) => (
-              <span>
-                <InlineMarkdown text={item} />
-              </span>
-            )}
-          />
-        ),
-      )}
-    </Typography>
   );
 }

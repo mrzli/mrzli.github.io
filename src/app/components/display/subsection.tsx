@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 
 import { cn } from '../../util';
 import { SPLIT_LAYOUT_CLASS_NAME } from '../layout/split-layout';
-import { ProseParagraphs } from './prose-paragraphs';
+import { ProseBlocks } from './prose-blocks';
 import { Typography } from './typography';
 
 export interface SubsectionProps {
@@ -38,8 +38,8 @@ export function Subsection({
       >
         {title}
       </Typography>
-      <ProseParagraphs
-        paragraphs={paragraphs}
+      <ProseBlocks
+        blocks={paragraphs}
         className={cn(placeBelowPeriod && 'lg:col-start-2 lg:row-start-2')}
       />
     </section>

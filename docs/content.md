@@ -18,9 +18,10 @@ Shared types are grouped under `types/`, with `index.ts` exporting every type:
 `date.ts` for `MonthYear`, `experience.ts` for experience entries, projects, and
 date ranges, `personal-projects.ts` for personal projects, `project.ts` for the
 shared project description, `text-block.ts` for paragraphs and bulleted lists in
-personal project text, written as inline Markdown so they can hold links, `links.ts` for shared links, and `skills.ts` and
-`background.ts` for their page content. Import shared types through
-`src/content/types`. Export-specific types stay in `exports/types.ts`.
+personal project text, written as inline Markdown so they can hold links,
+`links.ts` for shared links, and `skills.ts` and `background.ts` for their page
+content. Import shared types through `src/content/types`. Export-specific types
+stay in `exports/types.ts`.
 
 These are plain TypeScript modules. They do not depend on React, browser globals,
 or component props, so Bun scripts can import them directly. Pages and Storybook
