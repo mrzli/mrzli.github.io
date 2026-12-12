@@ -59,7 +59,7 @@ function detailedProjects(projects: readonly ExperienceProject[]): readonly CvPr
     title: project.title,
     technologies: project.tags,
     context: project.text,
-    contributions: project.roleText,
+    contributions: project.contributionText,
     startContinuationPage: false,
   }));
 }

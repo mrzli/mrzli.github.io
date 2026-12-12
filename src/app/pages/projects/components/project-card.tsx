@@ -5,11 +5,23 @@ import type { PersonalProject } from '@/content/types';
 
 export type ProjectCardProps = PersonalProject;
 
-export function ProjectCard({ title, text, roleText, tags, links }: ProjectCardProps): ReactNode {
+export function ProjectCard({
+  title,
+  text,
+  contributionText,
+  tags,
+  links,
+}: ProjectCardProps): ReactNode {
   return (
     <Card as='article' padding='large' className='flex flex-col'>
       <div className='flex flex-1 flex-col gap-5'>
-        <ProjectDetails title={title} headingAs='h2' text={text} roleText={roleText} tags={tags} />
+        <ProjectDetails
+          title={title}
+          headingAs='h2'
+          text={text}
+          contributionText={contributionText}
+          tags={tags}
+        />
 
         <LinkList
           layout='row'

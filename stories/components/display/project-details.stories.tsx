@@ -28,7 +28,7 @@ export const PersonalProject: Story = {
     title: personalProject.title,
     headingAs: 'h2',
     text: personalProject.text,
-    roleText: personalProject.roleText,
+    contributionText: personalProject.contributionText,
     tags: personalProject.tags,
   },
 };
@@ -42,7 +42,7 @@ export const LongExperience: Story = {
     title: integration.title,
     headingAs: 'h3',
     text: integration.text,
-    roleText: integration.roleText,
+    contributionText: integration.contributionText,
     tags: integration.tags,
   },
 };

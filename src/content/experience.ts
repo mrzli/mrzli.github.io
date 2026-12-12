@@ -17,7 +17,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'A web application for monitoring and controlling HVAC equipment across buildings and sites, developed for a large multinational. It is part of a complete hardware and software solution for facilities such as hotels and office buildings.',
         ],
-        roleText: [
+        contributionText: [
           'I joined an established team and built frontend sections, components, and controls to match UI designs, and fixed bugs.',
           "The work involved learning the HVAC domain and the platform's specialized technologies and tools.",
         ],
@@ -48,7 +48,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
           "The application is part of a larger warehouse automation product that combines physical robots with an extensive software stack for autonomous warehouse operations. The web application provides the system's user interface.",
           'The overall system is a very large project developed by dozens of people.',
         ],
-        roleText: [
+        contributionText: [
           "The project had been in development for several years by the time I joined. I was brought on to resolve existing issues and improve the frontend's structure, maintainability, and developer experience.",
           'I worked almost exclusively on the frontend alongside one other developer.',
           'The frontend had several variants maintained in separate repositories and branches. Each contained more than 100,000 lines of code, much of it similar across variants.',
@@ -77,7 +77,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'An integration connecting Oracle Eloqua, a B2B marketing automation platform, to a mobile messaging service so users can send SMS and WhatsApp messages within their campaigns. Users configure and monitor the integration through an embedded React interface, implemented as part of the project.',
         ],
-        roleText: [
+        contributionText: [
           'I independently built the integration, including the frontend, backend, database, and external API connections. Within broad constraints, including requirements to use JavaScript and MySQL, I made all technical and architectural decisions. I worked from general goals and platform documentation, clarified requirements with the client, and gave regular progress demos.',
           'The roughly 20,000-line application coordinated two-way asynchronous communication between the platforms. Campaigns involved sending hundreds of thousands of messages within a short time frame. I designed the integration to handle these messages and the resulting callbacks and interactions reliably, coordinating concurrent operations and preventing race conditions to avoid losing messages or delivery status updates. The messaging platform sent delivery and failure reports through webhooks, which the integration used to compile campaign statistics.',
           'Once the main functionality was in place, load testing exposed race conditions that I then fixed and covered with regression tests. I added extensive backend tests covering individual units, every endpoint, and complex asynchronous flows. Mockable database and service interfaces kept tests clean and fast. Detailed logging helped diagnose complex issues, including those race conditions, and supported monitoring.',
@@ -109,7 +109,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'A mobile application built for a Norwegian client, helping consumers in Norway monitor and manage electricity consumption, choose electricity providers, and view statistics and insights.',
         ],
-        roleText: [
+        contributionText: [
           'I worked exclusively on the React Native frontend, implementing screens and features as part of a team of eight developers.',
         ],
         tags: ['React Native', 'TypeScript', 'Expo', 'Jest', 'ESLint', 'Prettier'],
@@ -122,7 +122,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
           'A production system central to the business and operations of a leading mobile fueling company in California. At the time, the company had several hundred employees and was growing rapidly.',
           'Dozens of developers worked on this system, which included Angular and React web applications, iOS and Android apps, and a shared backend using Node.js, Express, and MongoDB.',
         ],
-        roleText: [
+        contributionText: [
           'I worked across the stack, spending about 70% of my time on the Node.js backend and 30% on the Angular administration app. My backend work covered all layers, from REST APIs to database access.',
           'I was responsible for parts of the system and occasionally made changes affecting the whole application. I planned and coordinated these changes with developers and project managers, delivering them without significant issues.',
           'I also ran production MongoDB migrations using scripts written in JavaScript. Through careful testing and execution, I completed these migrations without errors during my time at the company.',
@@ -146,7 +146,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'A web platform for a UK client that connected parties involved in the insurance process and supported searches for insurance schemes. The frontend contained about 100,000 lines of code.',
         ],
-        roleText: [
+        contributionText: [
           'The project had been in development for a year and a half when I joined. My work focused exclusively on the frontend. For most of my time on the project, I was the only developer working on it.',
           'At the time I joined, the frontend had numerous bugs and structural issues. I restructured much of it, from the UI to API integration, while also developing new features. This included refactoring entire application sections, resolving deep-rooted problems with TypeScript typing throughout the codebase, fixing other bugs, rebuilding state management and asynchronous API handling, and reorganizing the overall frontend architecture.',
           'I improved development scripts and the Webpack build, introduced formatting and linting, and added tests. I achieved good test coverage for utility code, added basic component tests, and wrote a handful of Cypress tests for more complex flows.',
@@ -173,7 +173,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'A large accounting and transactions application for a medium-sized Finnish company. It included dozens of screens for viewing and editing financial data, with complex business rules.',
         ],
-        roleText: [
+        contributionText: [
           'I worked exclusively on the frontend. A colleague and I joined after limited prototype development. We implemented most of the initial frontend and contributed to architectural decisions.',
           'Within a few months, the frontend team grew to more than ten people. From then on, my work included changes across the application, building subsystems and reusable patterns, developing larger features and screens, and maintenance.',
         ],
@@ -185,7 +185,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'A multi-tenant web application for managing graveyards, graves, and information about the deceased and grave owners. Interactive maps showed geospatial data for each grave.',
         ],
-        roleText: [
+        contributionText: [
           'I implemented nearly the entire application, both frontend and backend.',
           'I built the frontend with Vue and TypeScript, using Vuex for state management, Vuetify for UI components, and OpenLayers for maps. I wrote unit tests with Jest.',
           'I built the backend with Kotlin and Spring Boot, using Liquibase for database setup and migrations. I used PostgreSQL in production and an in-memory H2 database for development and testing. Liquibase made switching between the databases straightforward. I generated PDF reports with Jasper Reports.',
@@ -215,7 +215,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'A mobile application for the general public to buy parking tickets for parking lots and garages in Zagreb, Croatia.',
         ],
-        roleText: [
+        contributionText: [
           "I built the backend's central integration layer, connecting the Android and iOS apps with parking providers, payment processing, and data access.",
           'This included the REST API used by the mobile apps, backend validation, direct integration with parking provider APIs, and integration with payment providers through a component built by another developer.',
         ],
@@ -228,7 +228,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
           "NIAS (National Identification and Authentication System) is Croatia's national single sign-on system. It supports authentication through accredited providers, including government institutions, banks, and other trusted organizations.",
           'This integration enabled users to access government services connected to NIAS using credentials issued by the Croatian Postal Service.',
         ],
-        roleText: ['I implemented the entire integration.'],
+        contributionText: ['I implemented the entire integration.'],
         tags: ['Java', 'JSP', 'SOAP'],
       },
       {
@@ -239,7 +239,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
           'It accepted structured invoice data and checked individual fields and their combinations, including payment descriptions, destination accounts, dates, and payment references. It returned errors and warnings with details for each issue. The validation rules needed to be easy to update as requirements changed.',
           'Although part of a larger system, the component could be developed and tested independently.',
         ],
-        roleText: [
+        contributionText: [
           'I implemented the entire component and extensive unit tests in less than two weeks. The specification contained about 180 pages: roughly 30 pages of rules, followed by supporting tables and data.',
           "I translated those rules into a JSON configuration of about 3,000 lines and wrote the logic to parse and apply it. The component's isolated interface made it straightforward to test the complex validation logic, and I covered all the scenarios I could identify.",
           'QA then tested 100 scenarios manually and found about three failures. I converted their Excel results to CSV and used them to generate automated tests. After fixing the failures, every QA scenario became part of the regression suite. No further issues were reported after that.',
@@ -253,7 +253,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           "A roaming usage tracking system for Croatia's largest telecom, commissioned during significant changes to EU roaming rules. It provided usage statistics and helped detect abuse.",
         ],
-        roleText: [
+        contributionText: [
           'I implemented the entire backend, from the REST API to the repository layer, and built the reporting system using Jasper Reports.',
         ],
         tags: [
@@ -272,7 +272,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'A web application for online learning, with video courses and online meetings with whiteboards.',
         ],
-        roleText: [
+        contributionText: [
           'I took over the application after limited initial development by others and implemented or rewrote nearly all of it while working toward an MVP. I also handled deployment and collaborated directly with the client to define requirements.',
         ],
         tags: [
@@ -297,7 +297,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
           'A Ruby backend for talent acquisition software.',
           'A small React application for talent management and recruitment.',
         ],
-        roleText: [
+        contributionText: [
           'I built the data export service on my own.',
           'I joined an Alfresco project one or two weeks before its planned production release, with no prior experience of the platform or codebase. During that time, I resolved the issues the client needed fixed. Based on the results, the client commissioned further work on other projects.',
           'The two talent management projects each lasted several weeks. Another developer and I split the work evenly.',
@@ -321,7 +321,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
           "The Croatian Ministry of Finance's official e-Tax web application, used by citizens and businesses to submit tax forms electronically. Already a large application when I worked on it, it received more than one million page views per day.",
           'Alongside other features, it implemented a wide range of tax forms covering different types of tax reporting.',
         ],
-        roleText: [
+        contributionText: [
           'I fully implemented seven tax forms that were in production as of March 2016. I also contributed to about ten others, from bug fixes to substantial implementation. The system contained about 25 tax forms in total at the time.',
           'Each form required a web interface, XML import and export, PDF reporting, extensive server-side validation against business and legal rules, and changes to the data access layer.',
         ],
@@ -333,7 +333,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           "A web application for members of the public to submit data for location and building permits, built for Croatia's Ministry of Construction and Physical Planning.",
         ],
-        roleText: [
+        contributionText: [
           'I implemented much of the UI, including views, models, and controllers, a substantial part of the business logic, the entire data access layer, and PDF reporting.',
         ],
         tags: [
@@ -354,7 +354,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
           'XML processing components for validation, data manipulation, database export to XML, and XML import into databases.',
           'Programs for offline data processing, validation, and error reporting by email.',
         ],
-        roleText: [
+        contributionText: [
           'I worked across the stack on the two Web Forms applications, which were mainly in maintenance mode. Most tasks were bug fixes and small features, with some larger implementations.',
           'Most of the other components were small projects within larger systems, lasting a few days to a few weeks. I usually implemented them on my own.',
         ],
@@ -376,7 +376,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'A component for programmatic access to Microsoft Excel spreadsheets, supporting reading, writing, data manipulation, conversion, and printing.',
         ],
-        roleText: [
+        contributionText: [
           'I handled various development tasks, including exporting Excel data to a Windows Forms DataGrid while matching the original content, formatting, and styles as closely as possible.',
         ],
         tags: ['C#', 'Web Forms', 'WPF', 'Windows Forms'],
@@ -397,7 +397,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'A large WPF desktop application for operators to review inspection data and analyze damage in nuclear power plant steam generators.',
         ],
-        roleText: [
+        contributionText: [
           'I developed a large part of the application.',
           'I created custom WPF controls for 2D and 3D signal charts and plots. Rendering ran on a separate thread to keep the application responsive during intensive data processing and display.',
           'I worked on data persistence and versioning, signal filtering and mixing, and many WPF views and subsystems, from the UI to the persistence layer.',
@@ -411,7 +411,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
           "A WPF desktop application for controlling and monitoring a prototype robot used in steam generator inspections. It displayed the robot's position and state and complemented hardware and electronic handling of edge cases and failures.",
           'The robot was designed to walk along a steam generator tube wall to position inspection probes, reducing or eliminating operator exposure to ionizing radiation.',
         ],
-        roleText: [
+        contributionText: [
           'I implemented most of the application, including the entire GUI. It consisted mainly of custom graphical controls, with multithreading for the more complex displays to keep the application responsive.',
           'I built or fully rewrote nearly all the backend code down to the electronics controller interface.',
           'Another developer wrote the original controller code in a C-like language. I maintained it and made the required changes and fixes.',
@@ -434,7 +434,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'A web application for configuring and monitoring fuel dispenser drivers at fuel stations.',
         ],
-        roleText: [
+        contributionText: [
           'I implemented substantial parts of the application and maintained the entire project.',
         ],
         tags: ['C#', 'ASP.NET Web Forms', 'PostgreSQL'],
@@ -445,7 +445,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'A desktop application with a similar purpose to the web application, serving different drivers and clients.',
         ],
-        roleText: [
+        contributionText: [
           'I built the entire application, with custom controls for displaying and controlling fuel dispenser state and SQLite for storage.',
         ],
         tags: ['C#', 'Windows Forms', 'SQLite'],
@@ -456,7 +456,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'Fuel dispenser drivers and small tools for tasks such as regex validation and editing Windows registry entries.',
         ],
-        roleText: [
+        contributionText: [
           'I mainly fixed bugs and handled maintenance. I also built some of the tools in full.',
         ],
         tags: ['C#', 'C++'],
@@ -477,7 +477,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'Web applications for Croatian financial institutions, including banks, funds, and stock exchanges.',
         ],
-        roleText: [
+        contributionText: [
           'I handled small development tasks and bug fixes in the applications and their databases.',
         ],
         tags: ['C#', 'ASP.NET Web Forms', 'Microsoft SQL Server'],
@@ -498,7 +498,7 @@ export const EXPERIENCE_SECTIONS: readonly ExperienceEntry[] = [
         text: [
           'An exporter that converted body animations from 3ds Max Biped to MPEG-4 FBA for a larger face and body animation system.',
         ],
-        roleText: ['I implemented the entire exporter.'],
+        contributionText: ['I implemented the entire exporter.'],
         tags: ['C++', '3ds Max SDK'],
       },
     ],

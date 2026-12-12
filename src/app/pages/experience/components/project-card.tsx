@@ -12,7 +12,7 @@ export function ProjectCard({
   contentKey,
   title,
   text,
-  roleText,
+  contributionText,
   tags,
 }: ProjectCardProps): ReactNode {
   const anchor = getExperienceProjectAnchor({ id, contentKey });
@@ -24,7 +24,7 @@ export function ProjectCard({
           title={title}
           headingAs='h3'
           text={text}
-          roleText={roleText}
+          contributionText={contributionText}
           tags={tags}
           split
         />

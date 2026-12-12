@@ -61,8 +61,13 @@ function verify(): void {
       assert.equal(exported.title, project.title);
       assert.deepEqual(exported.technologies, project.tags);
       assert.deepEqual(exported.context, project.text);
-      assert.deepEqual(exported.contributions, project.roleText);
-      for (const value of [project.title, ...project.tags, ...project.text, ...project.roleText]) {
+      assert.deepEqual(exported.contributions, project.contributionText);
+      for (const value of [
+        project.title,
+        ...project.tags,
+        ...project.text,
+        ...project.contributionText,
+      ]) {
         assert.ok(detailed.includes(escapeLatex(value)), `Missing project content: ${value}`);
       }
     });

@@ -14,7 +14,7 @@ export interface ProjectDetailsProps {
   readonly titleHref?: string;
   readonly headingAs: ProjectHeadingElement;
   readonly text: readonly string[];
-  readonly roleText: readonly string[];
+  readonly contributionText: readonly string[];
   readonly tags: readonly string[];
   readonly split?: boolean;
 }
@@ -24,7 +24,7 @@ export function ProjectDetails({
   titleHref,
   headingAs,
   text,
-  roleText,
+  contributionText,
   tags,
   split = false,
 }: ProjectDetailsProps): ReactNode {
@@ -54,7 +54,7 @@ export function ProjectDetails({
           My contribution
         </Typography>
         <Typography variant='prose' as='div' className='space-y-4'>
-          {roleText.map((paragraph, index) => (
+          {contributionText.map((paragraph, index) => (
             <p key={index}>{paragraph}</p>
           ))}
         </Typography>
