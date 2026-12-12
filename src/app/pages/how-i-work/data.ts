@@ -19,43 +19,50 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
     label: 'Agentic Development',
     title: 'How I direct AI coding agents',
     paragraphs: [
-      'I build software by directing AI coding agents, mainly Claude Code, through the whole cycle: clarifying requirements, design, planning, implementation, and review. I treat the process itself as something to engineer: the skills, rules, and checks that steer the agents are versioned, tested, and improved after each piece of work.',
+      'I build software by directing AI coding agents, mainly Claude Code, through the whole cycle: clarifying requirements, design, planning, implementation, and review.',
+      'I treat the process itself as something to engineer: the skills, rules, and checks that steer the agents are versioned, tested, and improved after each piece of work.',
     ],
     subsections: [
       {
         title: 'Who does what',
         paragraphs: [
-          'I delegate as much of the work as I can. I no longer write code myself, and agents make many of the architectural decisions too, guided by my earlier decisions and the rules I have set. I set the direction and decide how the work is done. I check the results at a high level, sometimes decide on module organization or the architecture myself, and correct the agents when they get something wrong.',
+          'I delegate as much of the work as I can. I no longer write code myself, and agents make many of the architectural decisions too, guided by my earlier decisions and the rules I have set.',
+          'I set the direction and decide how the work is done. I check the results at a high level, sometimes decide on module organization or the architecture myself, and correct the agents when they get something wrong.',
         ],
       },
       {
         title: 'Working in parallel',
         paragraphs: [
-          'I cannot truly multitask, but I can multiplex. In one main session, I discuss and decide the next items while background agents implement what we already agreed, often more than ten in a session, each on its own branch. When an effort spans several repositories, one session coordinates the sessions in the others.',
+          'I cannot truly multitask, but I can multiplex. In one main session, I discuss and decide the next items while background agents implement what we already agreed, often more than ten in a session, each on its own branch.',
+          'When an effort spans several repositories, one session coordinates the sessions in the others.',
         ],
       },
       {
         title: 'A system, not ad hoc prompting',
         paragraphs: [
-          'I maintain a public collection of a few dozen [agent skills](https://github.com/mrzli/skills), reusable instructions an agent loads for one kind of task. They cover planning, implementation, code and architecture review, bug fixing, and implementing agreed work in the background while the discussion continues. Routing tests check that an agent picks the right skill for a request.',
+          'I maintain a public collection of a few dozen [agent skills](https://github.com/mrzli/skills), reusable instructions an agent loads for one kind of task. They cover planning, implementation, code and architecture review, bug fixing, and implementing agreed work in the background while the discussion continues.',
+          'Routing tests check that an agent picks the right skill for a request.',
         ],
       },
       {
         title: 'Instructions kept like code',
         paragraphs: [
-          'My global agent rules are versioned in Git and installed with my workstation setup, so every project and machine uses the same rules. They define when an agent must ask for approval, how it reports its choices, that it ranks options by the quality of the result rather than the effort, and how it keeps Git history linear. They also shape how agents report back so that I can take in results quickly. I mostly dictate, so every question and option gets a short ID that I can answer in a word.',
+          'My global agent rules are versioned in Git and installed with my workstation setup, so every project and machine uses the same rules. They define when an agent must ask for approval, how it reports its choices, that it ranks options by the quality of the result rather than the effort, and how it keeps Git history linear.',
+          'They also shape how agents report back so that I can take in results quickly. I mostly dictate, so every question and option gets a short ID that I can answer in a word.',
         ],
       },
       {
         title: 'Quality controls',
         paragraphs: [
-          "I automate as much of the checking as I can, setting up tests, linters, and other checks with the agents' help, so the work is verified deterministically rather than by judgment alone. Each project states which checks each kind of change requires. Each agent runs on a model that fits its task: a cheaper one for contained changes, the most capable one for design questions, bugs, and reviews. Another agent reviews every change before it is merged, sized to its risk, and user interface changes are checked in a real browser.",
+          "I automate as much of the checking as I can, setting up tests, linters, and other checks with the agents' help, so the work is verified deterministically rather than by judgment alone. Each project states which checks each kind of change requires.",
+          'Each agent runs on a model that fits its task: a cheaper one for contained changes, the most capable one for design questions, bugs, and reviews. Another agent reviews every change before it is merged, sized to its risk, and user interface changes are checked in a real browser.',
         ],
       },
       {
         title: 'Improving the process',
         paragraphs: [
-          'After finishing work, I look at where it went wrong or slowed down, such as recurring agent mistakes or weak verification, and adjust the skills and rules to match. This forms a feedback loop, in which each improvement makes the next one easier. Better skills make the agents work better, a better project workflow makes changes faster and verification cheaper, and a better architecture makes new features easier to add.',
+          'After finishing work, I look at where it went wrong or slowed down, such as recurring agent mistakes or weak verification, and adjust the skills and rules to match.',
+          'This forms a feedback loop, in which each improvement makes the next one easier. Better skills make the agents work better, a better project workflow makes changes faster and verification cheaper, and a better architecture makes new features easier to add.',
         ],
       },
       {
