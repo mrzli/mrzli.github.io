@@ -139,7 +139,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         paragraphs: [
           'Setting up a computer used to be a pain. Reinstalling meant installing every tool and recreating every setting by hand.',
           'I also did not want a broken or lost computer to cost me data, or the time to set everything up manually again. Such an event is unlikely, but it would have been a big problem if it happened.',
-          'I use more than one computer, and I wanted the same setup on all of them.',
+          'I use more than one computer, and I wanted the same setup on all of them, easy to keep in sync.',
         ],
       },
       {
@@ -151,7 +151,8 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'What Archon does for me',
         paragraphs: [
-          'A new computer becomes my development workstation with one setup run. The initial setup usually takes a few minutes to download and install everything, and any later setup usually takes seconds. My whole setup is in Archon, and all my code and data, Archon included, are stored remotely or can be regenerated, so if a computer fails, I lose nothing I cannot replace. I can also switch between machines freely.',
+          'The initial setup of a new computer takes a few commands and a few minutes to download and install everything. Later updates take one command and a few seconds.',
+          'My whole setup is in Archon, and all my code and data, Archon included, are stored remotely or can be regenerated, so if a computer fails, I lose nothing I cannot replace. I can also switch between machines freely.',
           'Every machine has the same tools and settings, including my [AI agent skills](https://github.com/mrzli/skills) and instructions. When I change how the agents work, every running agent session picks up the change at once.',
           'All my projects live in one place and stay in sync, and I can see at a glance where work is left unfinished. I keep my secrets, such as API tokens, in one place and sync them to all my projects with one command.',
           'One command opens and closes workspaces to match the projects I choose to work on. When I want to read the code itself, the same command opens those projects in an editor.',
