@@ -59,7 +59,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         title: 'Instructions kept like code',
         paragraphs: [
           'My global agent rules are versioned in Git and installed with my workstation setup, so every project and machine uses the same rules. They define when an agent must ask for approval, how it reports its choices, that it ranks options by the quality of the result rather than the effort, and how it keeps Git history linear.',
-          'They also shape how agents report back so that I can take in results quickly. I mostly dictate, so every question and option gets a short ID that I can answer in a word.',
+          'They also shape how agents report back so that I can take in results quickly. I mostly dictate, so every question and option gets a short ID that I can refer to by saying the ID.',
         ],
       },
       {
