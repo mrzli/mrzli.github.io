@@ -27,7 +27,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         title: 'Who does what',
         paragraphs: [
           'I delegate as much of the work as I can. I no longer write code myself, and agents make many of the architectural decisions too, guided by my earlier decisions and the rules I have set.',
-          'I set the direction and decide how the work is done: the coding style, what kind of verification a project gets and which tools run it, the commands a project offers, and the libraries and project templates that new work starts from. I work out many of these together with the agents.',
+          'I set the direction and decide how the work is done: the coding style, what kind of verification a project gets and which tools run it, the commands a project offers, and the libraries and project templates that new work starts from. I work out many of these together with the agents, and they get refined with each project.',
           'I check the results at a high level, sometimes decide on module organization or the architecture myself, and correct the agents when they get something wrong.',
         ],
       },
