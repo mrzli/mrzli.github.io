@@ -58,6 +58,36 @@ export const PROJECT_ITEMS: readonly PersonalProject[] = [
     ],
   },
   {
+    title: 'JavaScript libraries',
+    text: [
+      'A set of small TypeScript libraries that my other projects build on.',
+      'They cover assertions that narrow types, declaring command-line commands once to parse, document, and complete them, generic React controls built on shadcn/ui and Base UI, strict utility types, safe short descriptions of any value for messages, and strict number parsing and rounding.',
+    ],
+    roleText: [
+      'I maintain all the libraries. They share one set of rules, templates, and tooling, so each one is built and tested the same way.',
+    ],
+    tags: [
+      'TypeScript',
+      'React',
+      'Tailwind CSS',
+      'shadcn/ui',
+      'Base UI',
+      'Storybook',
+      'Vitest',
+      'Oxlint',
+      'Oxfmt',
+      'tsdown',
+    ],
+    links: [
+      { label: 'assert', href: 'https://github.com/mrzli-jslib/assert' },
+      { label: 'cli', href: 'https://github.com/mrzli-jslib/cli' },
+      { label: 'controls', href: 'https://github.com/mrzli-jslib/controls' },
+      { label: 'generic-types', href: 'https://github.com/mrzli-jslib/generic-types' },
+      { label: 'inspect', href: 'https://github.com/mrzli-jslib/inspect' },
+      { label: 'numeric', href: 'https://github.com/mrzli-jslib/numeric' },
+    ],
+  },
+  {
     title: 'Symbol Jump',
     text: ['A complete, fully featured clone of Doodle Jump.'],
     roleText: [
