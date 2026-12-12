@@ -25,8 +25,8 @@ stay in `exports/types.ts`.
 
 Experience project `text` and `contributionText` are plain text, not inline
 Markdown, because the CV and LinkedIn exports print them as plain text. Personal
-project text may use inline Markdown. `test/content/experience.test.ts` fails on
-Markdown syntax in experience text.
+project text may use inline Markdown. `test/content/experience.test.ts` fails
+when experience text contains `[`, `]`, a backtick, `*`, or `_`.
 
 These are plain TypeScript modules. They do not depend on React, browser globals,
 or component props, so Bun scripts can import them directly. Pages and Storybook
