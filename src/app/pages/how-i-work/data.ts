@@ -34,8 +34,9 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'Working in parallel',
         paragraphs: [
-          'I cannot truly multitask, but I can multiplex. In one main session, I discuss and decide the next items while background agents implement what we already agreed, often more than ten in a session, each on its own branch.',
-          'When an effort spans several repositories, one session coordinates the sessions in the others.',
+          'Agentic work lends itself to parallel work, although sometimes I still do one thing at a time.',
+          'The first level is working alongside the agents. In one main session, I discuss and decide the next items while background agents implement what we already agreed, often more than ten in a session, each on its own branch.',
+          'Beyond that, I cannot truly multitask, but I can multiplex. I keep several efforts going at once, often in different repositories, and hand each one to the agents as soon as it is decided. When an effort spans several repositories, one session coordinates the sessions in the others.',
         ],
       },
       {
