@@ -23,9 +23,9 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
     ],
     subsections: [
       {
-        title: 'What I keep for myself',
+        title: 'Who does what',
         paragraphs: [
-          'I own the requirements, architecture, naming, and scope, and I decide whether a result is good enough. Agents propose and implement. I approve or reject their proposals, have them report every choice they made beyond what I approved, and correct their mistakes.',
+          'I delegate as much of the work as I can. I no longer write code myself, and agents make many of the architectural decisions too, guided by my earlier decisions and the rules I have set. I set the direction and decide how the work is done. I check the results at a high level, sometimes decide on module organization or the architecture myself, and correct the agents when they get something wrong.',
         ],
       },
       {
@@ -49,7 +49,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'Quality controls',
         paragraphs: [
-          "Each project states which checks each kind of change requires. I review changes before they are merged, check user interface changes in a real browser, and keep each self-contained change in its own commit. Each agent runs on a model that fits its task: a cheaper one for contained changes, the most capable one for design questions, bugs, and reviews. Each review is sized to the change's risk.",
+          "I automate as much of the checking as I can, setting up tests, linters, and other checks with the agents' help, so the work is verified deterministically rather than by judgment alone. Each project states which checks each kind of change requires. Each agent runs on a model that fits its task: a cheaper one for contained changes, the most capable one for design questions, bugs, and reviews. Another agent reviews every change before it is merged, sized to its risk, and user interface changes are checked in a real browser.",
         ],
       },
       {
