@@ -37,7 +37,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'A system, not ad hoc prompting',
         paragraphs: [
-          'I maintain a public collection of about 30 [agent skills](https://github.com/mrzli/skills), reusable instructions an agent loads for one kind of task. They cover planning, implementation, code and architecture review, bug fixing, and implementing agreed work in the background while the discussion continues. Routing tests check that an agent picks the right skill for a request.',
+          'I maintain a public collection of a few dozen [agent skills](https://github.com/mrzli/skills), reusable instructions an agent loads for one kind of task. They cover planning, implementation, code and architecture review, bug fixing, and implementing agreed work in the background while the discussion continues. Routing tests check that an agent picks the right skill for a request.',
         ],
       },
       {
