@@ -35,3 +35,15 @@ export const WithPeriod: Story = {
     ],
   },
 };
+
+export const SplitWithPeriod: Story = {
+  args: {
+    title: 'Directing an agent',
+    period: 'First half of 2026',
+    split: true,
+    paragraphs: [
+      'I guided the agent explicitly, telling it what to build and how, and it wrote the code.',
+      'Each change was reviewed before it was merged.',
+    ],
+  },
+};
