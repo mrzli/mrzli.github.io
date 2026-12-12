@@ -79,7 +79,8 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'What this means for clients',
         paragraphs: [
-          'My architecture and code standards are the same as before. More of my time goes to requirements, design, review, and understanding the problem domain.',
+          'Agentic development has raised the baseline. A client can get the same quality as before, or somewhat better, at a higher speed. In some phases of a project, such as an early prototype, they can also accept a few reasonable compromises for much higher speed. Everything is a compromise, and the client decides where the balance sits.',
+          'Either way, more of my time goes to requirements, design, review, and understanding the problem domain.',
         ],
       },
     ],
