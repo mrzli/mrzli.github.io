@@ -131,13 +131,12 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
     label: 'Workstation',
     title: 'A workstation defined as code',
     paragraphs: [
-      'I would rather solve a problem properly once than keep dealing with it again and again. Setting up and maintaining computers was one of those problems, so I define my whole workstation as code, in a repository called [Archon](https://github.com/mrzli/archon) that builds on the base [Omarchy](https://omarchy.org/) system.',
+      'Setting up a computer used to be a pain. Now my base system is [Omarchy](https://omarchy.org/), and everything I add on top of it, the programs I use and their settings, is defined as code in my repository [Archon](https://github.com/mrzli/archon). Installing or updating all of it on a machine is usually one short command.',
     ],
     subsections: [
       {
         title: 'The problem',
         paragraphs: [
-          'I used to hate setting up a computer. Reinstalling meant installing every tool and recreating every setting by hand, which was long and annoying.',
           'I also did not want a broken or lost computer to cost me data, or the time to set everything up again. Such an event is unlikely, but would be disruptive.',
           'I also use more than one computer, and I wanted to be able to switch between them easily.',
         ],
