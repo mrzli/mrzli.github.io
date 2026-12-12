@@ -25,3 +25,13 @@ export const Default: Story = {
     ],
   },
 };
+
+export const WithPeriod: Story = {
+  args: {
+    title: 'Directing an agent',
+    period: 'New Year 2026',
+    paragraphs: [
+      'I guided the agent explicitly, telling it what to build and how, and it wrote the code.',
+    ],
+  },
+};
