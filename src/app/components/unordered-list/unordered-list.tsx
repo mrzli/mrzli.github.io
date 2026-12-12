@@ -11,7 +11,7 @@ export function UnorderedList<T>({ items, renderItem }: UnorderedListProps<T>) {
   const renderItemFinal = renderItem ?? DEFAULT_RENDER_FUNCTION;
 
   return (
-    <ul className='flex flex-col gap-3'>
+    <ul className='flex flex-col gap-1.5'>
       {items.map((item, index) => (
         <UnorderedListItem key={index}>{renderItemFinal(item)}</UnorderedListItem>
       ))}
