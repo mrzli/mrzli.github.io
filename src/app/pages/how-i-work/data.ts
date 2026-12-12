@@ -34,9 +34,16 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'Working in parallel',
         paragraphs: [
-          'Agentic work lends itself to parallel work, although sometimes I still do one thing at a time.',
-          'The first level is working alongside the agents. In one main session, I discuss and decide the next items while multiple agents implement what we already agreed in the background, each on its own branch.',
-          'Beyond that, I cannot truly multitask, but I can multiplex. I keep several efforts going at once, often in different repositories, and hand each one to the agents as soon as it is decided. When an effort spans several repositories, one session coordinates the sessions in the others.',
+          'Sometimes I still focus on one thing at a time and work through it step by step.',
+          'Agents make parallel work much easier, though. The most direct way is to hand them a group of tasks at once. Tasks that do not touch the same part of the code can usually run in parallel, each agent on its own branch.',
+          'While the agents work, I keep working too. In the same session, I design the next feature or plan the next group of tasks.',
+        ],
+      },
+      {
+        title: 'Switching between efforts',
+        paragraphs: [
+          'I cannot do several things at once myself, but I can multiplex. I design one piece of work, hand it to the agents, and switch to a session where I work on something else. That helps when projects are related, such as when I update my skills alongside a project that uses them, or when I have to wait for the agents before I can decide what comes next.',
+          'A session can also work across several repositories at once, either from a directory above them or by coordinating the sessions in each repository.',
         ],
       },
       {
