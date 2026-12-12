@@ -17,7 +17,7 @@ export function ProjectCard({
       <div className='flex flex-1 flex-col gap-5'>
         <ProjectDetails
           title={title}
-          headingAs='h2'
+          headingAs='h3'
           text={text}
           contributionText={contributionText}
           tags={tags}

@@ -8,7 +8,7 @@ Edit reusable professional facts and website prose in `src/content/`:
 | `experience.ts`           | Employment dates, roles, client projects, technologies, and contributions.                      |
 | `skills.ts`               | Skill classifications and operating-system experience.                                          |
 | `primary-technologies.ts` | The selected technologies shown on Home.                                                        |
-| `projects.ts`             | Personal projects and their links.                                                              |
+| `projects.ts`             | Personal projects and their links, in titled groups (Web, Games, Developer tooling).            |
 | `background.ts`           | Education, learning, languages, and other background facts.                                     |
 | `experience-keys.ts`      | Stable keys connecting experience records with tailored export content.                         |
 | `project-anchors.ts`      | Stable IDs for the three homepage project links.                                                |

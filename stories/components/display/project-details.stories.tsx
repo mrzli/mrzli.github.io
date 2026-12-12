@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { MemoryRouter } from 'react-router';
 
 import { EXPERIENCE_SECTIONS } from '@/content/experience';
-import { PROJECT_ITEMS } from '@/content/projects';
+import { PROJECT_GROUPS } from '@/content/projects';
 
 const meta = {
   component: ProjectDetails,
@@ -21,7 +21,8 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-const personalProject = PROJECT_ITEMS[0];
+const projects = PROJECT_GROUPS.flatMap((group) => group.projects);
+const personalProject = projects[0];
 
 export const PersonalProject: Story = {
   args: {
@@ -33,7 +34,7 @@ export const PersonalProject: Story = {
   },
 };
 
-const libraries = PROJECT_ITEMS.find((project) => project.title === 'TypeScript libraries')!;
+const libraries = projects.find((project) => project.title === 'TypeScript libraries')!;
 
 export const WithList: Story = {
   args: {
