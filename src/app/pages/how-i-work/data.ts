@@ -36,13 +36,13 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         paragraphs: [
           'Sometimes I still focus on one thing at a time and work through it step by step.',
           'Agents make parallel work much easier, though. The most direct way is to hand them a group of tasks at once. Tasks that do not touch the same part of the code can usually run in parallel, each agent on its own branch.',
-          'While the agents work, I keep working too. In the same session, I design the next feature or plan the next group of tasks.',
+          'While the agents work, I can keep working too. In the same session, I design the next feature or plan the next group of tasks.',
         ],
       },
       {
         title: 'Switching between efforts',
         paragraphs: [
-          'I cannot do several things at once myself, but I can multiplex. I design one piece of work, hand it to the agents, and switch to a session where I work on something else. That helps when projects are related, such as when I update my skills alongside a project that uses them, or when I have to wait for the agents before I can decide what comes next.',
+          'I cannot do several things at once myself, but I can multiplex. I design one piece of work, hand it to the agents, and switch to a session where I work on something else. That helps when projects are related, such as when I update my skills alongside a project that uses them, or when I have to wait for the agents to finish some work before I can make the next decision in that repository.',
           'A session can also work across several repositories at once, either from a directory above them or by coordinating the sessions in each repository.',
         ],
       },
@@ -51,6 +51,8 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         paragraphs: [
           'I maintain a public collection of a few dozen [agent skills](https://github.com/mrzli/skills), reusable instructions an agent loads for one kind of task. They cover planning, implementation, code and architecture review, bug fixing, and implementing agreed work in the background while the discussion continues.',
           'Routing tests check that an agent picks the right skill for a request.',
+          "Projects get the same development tooling from a template I maintain, [project-tooling](https://github.com/mrzli/project-tooling), which sets up a single command for a project's development tasks and keeps it in sync, so agents find the same commands everywhere.",
+          'A group of related repositories, such as my family of libraries, gets a meta repository of its own. It holds what the repositories share but none of them owns: plans, the backlog, investigations, and the instructions and skills for sessions that work across the whole group.',
         ],
       },
       {
@@ -85,6 +87,10 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         href: 'https://github.com/mrzli/skills',
         label: 'Agent skills on GitHub',
+      },
+      {
+        href: 'https://github.com/mrzli/project-tooling',
+        label: 'Project tooling on GitHub',
       },
     ],
   },
