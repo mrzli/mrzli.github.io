@@ -31,25 +31,25 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'Working in parallel',
         paragraphs: [
-          'I cannot truly multitask, but I can multiplex. I design the next feature with one agent while others implement what we already agreed, sometimes several changes at once.',
+          'I cannot truly multitask, but I can multiplex. In one main session, I discuss and decide the next items while background agents implement what we already agreed, often more than ten in a session, each on its own branch. When an effort spans several repositories, one session coordinates the sessions in the others.',
         ],
       },
       {
         title: 'A system, not ad hoc prompting',
         paragraphs: [
-          'I maintain a public collection of over 30 [agent skills](https://github.com/mrzli/skills), reusable instructions an agent loads for one kind of task. They cover planning, implementation, code and architecture review, bug fixing, and implementing agreed work in the background while the discussion continues. Routing tests check that an agent picks the right skill for a request.',
+          'I maintain a public collection of about 30 [agent skills](https://github.com/mrzli/skills), reusable instructions an agent loads for one kind of task. They cover planning, implementation, code and architecture review, bug fixing, and implementing agreed work in the background while the discussion continues. Routing tests check that an agent picks the right skill for a request.',
         ],
       },
       {
         title: 'Instructions kept like code',
         paragraphs: [
-          'My global agent rules are versioned in Git and installed with my workstation setup, so every project and machine uses the same rules. They define when an agent must ask for approval, how it reports its choices, that it ranks options by the quality of the result rather than the effort, and how it keeps Git history linear. They also shape how agents report back so that I can take in results quickly. For example, every question and option gets a short ID that I can answer in a word.',
+          'My global agent rules are versioned in Git and installed with my workstation setup, so every project and machine uses the same rules. They define when an agent must ask for approval, how it reports its choices, that it ranks options by the quality of the result rather than the effort, and how it keeps Git history linear. They also shape how agents report back so that I can take in results quickly. I mostly dictate, so every question and option gets a short ID that I can answer in a word.',
         ],
       },
       {
         title: 'Quality controls',
         paragraphs: [
-          'Each project states which checks each kind of change requires. I review changes before they are merged, check user interface changes in a real browser, and keep each self-contained change in its own commit.',
+          "Each project states which checks each kind of change requires. I review changes before they are merged, check user interface changes in a real browser, and keep each self-contained change in its own commit. Each agent runs on a model that fits its task: a cheaper one for contained changes, the most capable one for design questions, bugs, and reviews. Each review is sized to the change's risk.",
         ],
       },
       {
@@ -61,7 +61,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'What this means for clients',
         paragraphs: [
-          'My architecture and code standards are the same as before. More of my time goes to requirements, design, and review.',
+          'My architecture and code standards are the same as before. More of my time goes to requirements, design, review, and understanding the problem domain.',
         ],
       },
     ],
