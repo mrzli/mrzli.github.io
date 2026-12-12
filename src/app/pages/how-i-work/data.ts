@@ -79,7 +79,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'What this means for clients',
         paragraphs: [
-          'Agentic development has raised the baseline. Even a project that keeps its usual way of working, and only adds the agents as tools, gets better work done faster.',
+          'Agentic development has raised the baseline. Even when the people on a project keep their usual way of working and only add the agents as tools, the work gets better and faster.',
           'Adapting fully to the agentic way of working goes much further. With some reasonable compromises, the speedup can be dramatic, by an order of magnitude or more. Like everything, it is a trade-off, and the client decides where the balance sits.',
           'Either way, more of my time goes to requirements, design, review, and understanding the problem domain.',
         ],
