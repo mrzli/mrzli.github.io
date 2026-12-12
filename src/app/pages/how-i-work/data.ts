@@ -66,7 +66,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         title: 'Quality controls',
         paragraphs: [
           "I automate as much of the checking as I can, setting up tests, linters, and other checks with the agents' help, so the work is verified deterministically rather than by judgment alone. Each project states which checks each kind of change requires.",
-          'Each agent runs on a model that fits its kind of work: the cheapest for contained changes, a middle one for changes across several parts of the code, and the most capable for bugs, performance work, investigations, and open design questions. Before a change is merged, an agent on a stronger model than the one that wrote it reviews the change, as deeply as its risk calls for. User interface changes are also checked in a real browser.',
+          'Each agent runs on a model that fits its kind of work: the cheapest for contained changes, a middle one for changes across several parts of the code, and the most capable for bugs, performance work, investigations, and open design questions. Before a change is merged, an agent on a stronger model than the one that wrote it reviews the change, as deeply as its risk calls for. User interface changes are also checked in the running application, such as a real browser for a website.',
         ],
       },
       {
