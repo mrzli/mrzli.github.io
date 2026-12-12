@@ -7,6 +7,7 @@ import { cn } from '../../util';
 import { SPLIT_LAYOUT_CLASS_NAME } from '../layout/split-layout';
 import { TagList } from '../layout/tag-list';
 import { UnorderedList } from '../unordered-list';
+import { InlineMarkdown } from './inline-markdown';
 import { Typography } from './typography';
 
 const PROJECT_HEADING_ELEMENTS = ['h2', 'h3'] as const;
@@ -88,9 +89,19 @@ function TextBlocks({ blocks }: TextBlocksProps): ReactNode {
     <Typography variant='prose' as='div' className='space-y-4'>
       {blocks.map((block, index) =>
         typeof block === 'string' ? (
-          <p key={index}>{block}</p>
+          <p key={index}>
+            <InlineMarkdown text={block} />
+          </p>
         ) : (
-          <UnorderedList key={index} items={block.items} />
+          <UnorderedList
+            key={index}
+            items={block.items}
+            renderItem={(item) => (
+              <span>
+                <InlineMarkdown text={item} />
+              </span>
+            )}
+          />
         ),
       )}
     </Typography>

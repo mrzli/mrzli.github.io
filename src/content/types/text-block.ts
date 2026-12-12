@@ -1,4 +1,4 @@
-/** A paragraph as a plain string, or a bulleted list. */
+/** A paragraph as an inline Markdown string, or a bulleted list of inline Markdown items. */
 export type TextBlock = string | TextList;
 
 export interface TextList {
