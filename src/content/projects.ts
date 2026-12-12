@@ -150,7 +150,7 @@ export const PROJECT_GROUPS: readonly PersonalProjectGroup[] = [
         title: 'Project Tooling',
         text: [
           "A template for a project's development tooling. A project that uses it gets `bin/dev`, one command for the project's development tasks, backed by a Bun package in `tools/`.",
-          'The commands are declared once with the `cli` library, which parses them, writes their help, and completes them in the shell.',
+          'The commands are declared once with the [cli](https://github.com/mrzli-jslib/cli) library, which parses them, writes their help, and completes them in the shell.',
           "A sync command brings the template's later changes into every project that uses it, each on its own branch, so agents find the same commands everywhere.",
         ],
         contributionText: [
