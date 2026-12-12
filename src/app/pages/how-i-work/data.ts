@@ -58,7 +58,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'Instructions kept like code',
         paragraphs: [
-          'My [global agent rules](https://github.com/mrzli/archon/blob/master/data/home/.agents/AGENTS.md) are part of Archon, my workstation setup, so every project and machine uses the same rules. They define when an agent must ask for approval, how it reports its choices, that it recommends the option with the better result even when it takes more work, and how it keeps Git history clean.',
+          'My [global agent rules](https://github.com/mrzli/archon/blob/master/data/home/.agents/AGENTS.md) are part of Archon, my workstation setup, so every project and machine uses the same rules. They define when an agent must ask for approval, how it reports its choices, and how it keeps Git history clean. They also put the quality of the result, such as the code, ahead of how much time and work the agents need to reach it, within reason.',
           'They also shape how agents report back so that I can take in results quickly. I mostly dictate, so every question and option gets a short ID that I can refer to by saying the ID.',
         ],
       },
