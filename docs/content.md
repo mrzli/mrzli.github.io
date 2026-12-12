@@ -23,6 +23,11 @@ personal project text, written as inline Markdown so they can hold links,
 content. Import shared types through `src/content/types`. Export-specific types
 stay in `exports/types.ts`.
 
+Experience project `text` and `contributionText` are plain text, not inline
+Markdown, because the CV and LinkedIn exports print them as plain text. Personal
+project text may use inline Markdown. `test/content/experience.test.ts` fails on
+Markdown syntax in experience text.
+
 These are plain TypeScript modules. They do not depend on React, browser globals,
 or component props, so Bun scripts can import them directly. Pages and Storybook
 read the same content. Page-specific navigation labels, Skills definitions, and
