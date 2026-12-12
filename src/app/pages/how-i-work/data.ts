@@ -79,7 +79,8 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'What this means for clients',
         paragraphs: [
-          'Agentic development has raised the baseline. A client can get better quality at a significantly higher speed. The gain is smaller when they want every step checked by hand, although manual checking is not perfect either. In some phases of a project, such as an early prototype, they can also accept a few reasonable compromises for much higher speed. Everything is a compromise, and the client decides where the balance sits.',
+          'Agentic development has raised the baseline: work of better quality, delivered significantly faster.',
+          'Like everything, it is a compromise, and the client sets it. Checking every step by hand keeps the gain more modest. In some phases of a project, such as an early prototype, a few reasonable shortcuts bring much higher speed.',
           'Either way, more of my time goes to requirements, design, review, and understanding the problem domain.',
         ],
       },
