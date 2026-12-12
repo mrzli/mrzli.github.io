@@ -121,7 +121,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         period: 'Since October 2026',
         paragraphs: [
           "In early October 2026, I tried Anthropic's Claude Opus 5.5, and from there things took off quickly. The model works remarkably well. At the same time, my process changed dramatically, in the feedback loop described above. Development has become incredibly fun: I say what I want and get it, and so far the only limit seems to be how fast I can think through features and architecture.",
-          'My productivity has grown immensely, even compared with a month or two ago. The caveat is that this was on a personal project, free of the constraints, justified or otherwise, that come with client work.',
+          'By raw measures, such as commits, my output grew somewhere between ten and a hundred times in the first few weeks of working this way. In the months since, it has roughly quadrupled again. The caveat is that this was on a personal project, free of the constraints, justified or otherwise, that come with client work.',
         ],
       },
       {
