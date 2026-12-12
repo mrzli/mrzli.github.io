@@ -72,7 +72,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
       {
         title: 'Improving the process',
         paragraphs: [
-          'After finishing work, I look at where it went wrong or slowed down, such as recurring agent mistakes or weak verification, and adjust the skills and rules to match.',
+          'Periodically, I look back at recent work to see where it went wrong or slowed down, such as recurring agent mistakes or weak verification, and adjust the skills and rules to match.',
           'This forms a feedback loop, in which each improvement makes the next one easier. Better skills make the agents work better, a better project workflow makes changes faster and verification cheaper, and a better architecture makes new features easier to add.',
         ],
       },
