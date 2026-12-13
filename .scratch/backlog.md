@@ -43,8 +43,3 @@
      - Termination and notice period, and whether they are asymmetric, such as a 30-day notice for me while they have many grounds for immediate termination.
      - Overall tone.
    - Overall score from 0 (completely fair) to 10 (disastrous), possibly color-coded from blue through green, yellow, and orange to red, with a label and a short description for each level.
-10. Highest priority: use bulleted lists on the How I Work page where a section is a set of separate points.
-    - "What Archon does for me": one item per benefit.
-    - "The problem": one item per pain point.
-    - Keep "Quality controls" and the narrative sections as paragraphs.
-    - Needs the paragraph-or-list text type that project cards use, rendered by the shared `ProseBlocks` component (on branch `add-js-libraries-project` until it is merged).

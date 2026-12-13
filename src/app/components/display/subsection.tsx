@@ -1,5 +1,7 @@
 import type { ReactNode } from 'react';
 
+import type { TextBlock } from '@/content/types';
+
 import { cn } from '../../util';
 import { SPLIT_LAYOUT_CLASS_NAME } from '../layout/split-layout';
 import { ProseBlocks } from './prose-blocks';
@@ -8,17 +10,12 @@ import { Typography } from './typography';
 export interface SubsectionProps {
   readonly title: string;
   readonly period?: string;
-  readonly paragraphs: readonly string[];
+  readonly blocks: readonly TextBlock[];
   readonly split?: boolean;
 }
 
-export function Subsection({
-  title,
-  period,
-  paragraphs,
-  split = false,
-}: SubsectionProps): ReactNode {
-  // In the split layout, the period sits above the title in the heading column, and the paragraphs share the title's row so their first line aligns with the title's baseline.
+export function Subsection({ title, period, blocks, split = false }: SubsectionProps): ReactNode {
+  // In the split layout, the period sits above the title in the heading column, and the text shares the title's row so its first line aligns with the title's baseline.
   const placeBelowPeriod = split && period !== undefined;
 
   return (
@@ -39,7 +36,7 @@ export function Subsection({
         {title}
       </Typography>
       <ProseBlocks
-        blocks={paragraphs}
+        blocks={blocks}
         className={cn(placeBelowPeriod && 'lg:col-start-2 lg:row-start-2')}
       />
     </section>

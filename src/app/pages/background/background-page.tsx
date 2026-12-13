@@ -53,7 +53,7 @@ export function BackgroundPage(): ReactNode {
 
             <div className='flex flex-col gap-8 border-t border-slate-200 pt-5 dark:border-slate-800'>
               {ADDITIONAL_LEARNING_ITEMS.map((item) => (
-                <Subsection key={item.title} title={item.title} paragraphs={[item.text]} />
+                <Subsection key={item.title} title={item.title} blocks={[item.text]} />
               ))}
             </div>
           </div>

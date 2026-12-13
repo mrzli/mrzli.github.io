@@ -19,7 +19,7 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {
   args: {
     title: 'Quality controls',
-    paragraphs: [
+    blocks: [
       'Each project states which checks each kind of change requires.',
       'Changes are reviewed before they are merged.',
     ],
@@ -30,7 +30,7 @@ export const WithPeriod: Story = {
   args: {
     title: 'Directing an agent',
     period: 'Before 2023',
-    paragraphs: [
+    blocks: [
       'I guided the agent explicitly, telling it what to build and how, and it wrote the code.',
     ],
   },
@@ -41,7 +41,7 @@ export const SplitWithPeriod: Story = {
     title: 'Directing an agent',
     period: 'First half of 2026',
     split: true,
-    paragraphs: [
+    blocks: [
       'I guided the agent explicitly, telling it what to build and how, and it wrote the code.',
       'Each change was reviewed before it was merged.',
     ],
