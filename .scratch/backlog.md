@@ -43,3 +43,6 @@
      - Termination and notice period, and whether they are asymmetric, such as a 30-day notice for me while they have many grounds for immediate termination.
      - Overall tone.
    - Overall score from 0 (completely fair) to 10 (disastrous), possibly color-coded from blue through green, yellow, and orange to red, with a label and a short description for each level.
+10. Undecided: should the TypeScript libraries project's contribution text say that AI agents implement the libraries, like Project Tooling does?
+    - Current text: "I maintain all the libraries. They share one set of rules, templates, and tooling, so each one is built and tested the same way."
+    - Possible text: "I maintain the libraries and decide what they offer. AI agents implement them. They share one set of rules, templates, and tooling, so each one is built and tested the same way."
