@@ -47,3 +47,19 @@ export const SplitWithPeriod: Story = {
     ],
   },
 };
+
+export const SplitWithList: Story = {
+  args: {
+    title: 'The problem',
+    split: true,
+    blocks: [
+      {
+        items: [
+          'Setting up a computer by hand took a long time.',
+          'A lost computer could cost data and setup time.',
+          'Several computers had to be kept in sync.',
+        ],
+      },
+    ],
+  },
+};
