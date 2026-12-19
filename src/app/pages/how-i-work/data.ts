@@ -51,7 +51,7 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         blocks: [
           'I maintain a public collection of a few dozen [agent skills](https://github.com/mrzli/skills), reusable instructions that an agent loads for a specific kind of task. They cover design, implementation, code and architecture review, bug fixing, and implementing agreed work in the background.',
           'Routing tests check that an agent picks the right skill for a request.',
-          "My newer projects get the same development tooling from a template I maintain, [project-tooling](https://github.com/mrzli/project-tooling). It sets up a single command for a project's development tasks and keeps it in sync, so agents find the same commands everywhere.",
+          "My newer projects get the same development tooling from a template I maintain, [project-template](https://github.com/mrzli/project-template). It sets up a single command for a project's development tasks and keeps it in sync, so agents find the same commands everywhere.",
           'A group of related repositories, such as my family of libraries, gets a meta repository of its own. It holds what the repositories share but none of them owns: plans, the backlog, investigations, the library templates, and the instructions for sessions that work across the whole group.',
         ],
       },
@@ -92,8 +92,8 @@ export const WORK_SECTIONS: readonly WorkSection[] = [
         label: 'Agent skills on GitHub',
       },
       {
-        href: 'https://github.com/mrzli/project-tooling',
-        label: 'Project tooling on GitHub',
+        href: 'https://github.com/mrzli/project-template',
+        label: 'Project template on GitHub',
       },
     ],
   },
